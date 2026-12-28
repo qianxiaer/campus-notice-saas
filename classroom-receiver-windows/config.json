@@ -1,0 +1,16 @@
+{
+  "device_uuid": "WIN-CLS-02B5BFA6",
+  "device_name": "多媒体教室大屏",
+  "school_id": 1,
+  "server_ws_url": "ws://43.180.203.248:18080/ws/device",
+  "server_http_url": "http://43.180.203.248:18080",
+  "room_name": "多媒体主教室",
+  "current_class_id": 1,
+  "current_class_name": "六年级1班",
+  "is_paired": true,
+  "pair_code": "545534",
+  "tts_enabled_default": true,
+  "tts_volume": 100,
+  "tts_rate": 0,
+  "autostart_initialized": true
+}

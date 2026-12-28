@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小红书纯文字爆款大字报封面</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #e2e8f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      padding: 2rem;
+    }
+
+    /* 小红书标准 3:4 比例卡片 (900px * 1200px 超清渲染) */
+    .xhs-card {
+      width: 540px;
+      height: 720px;
+      background: #faf8f5; /* 温暖纯净的浅米纸张底色 */
+      background-image: radial-gradient(#ece7de 1px, transparent 1px);
+      background-size: 24px 24px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.15), 0 0 1px 1px rgba(0, 0, 0, 0.05);
+      padding: 3.5rem 2.8rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* 顶部光影微装饰 */
+    .card-glow {
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 300px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* 顶部胶囊标签 */
+    .top-badge {
+      display: inline-flex;
+      align-items: center;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 0.55rem 1.6rem;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    /* 中间主体文字区 */
+    .center-content {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: auto 0;
+    }
+
+    /* 核心巨大标题 */
+    .main-title {
+      font-size: 3.6rem;
+      font-weight: 900;
+      line-height: 1.25;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .main-title .highlight-line {
+      display: block;
+      color: #2563eb;
+    }
+
+    /* 副标题痛点共鸣 */
+    .sub-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #334155;
+      line-height: 1.65;
+      max-width: 440px;
+      background: #ffffff;
+      padding: 1rem 1.4rem;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+    }
+
+    .sub-title span {
+      color: #dc2626; /* 痛点醒目红 */
+    }
+
+    /* 底部信任标签 */
+    .bottom-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 0.6rem 1.4rem;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #475569;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .bottom-badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+    }
+
+    /* 提示条 */
+    .tip-bar {
+      position: fixed;
+      bottom: 1rem;
+      background: #1e293b;
+      color: #f8fafc;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="xhs-card">
+    <div class="card-glow"></div>
+
+    <!-- 顶部标签 -->
+    <div class="top-badge">
+      [ 建议班主任人手一份 · 永久免费 ]
+    </div>
+
+    <!-- 中间核心大字 -->
+    <div class="center-content">
+      <h1 class="main-title">
+        送给所有老师的<br>
+        <span class="highlight-line">一份大礼物</span>
+      </h1>
+
+      <p class="sub-title">
+        别再<span>扯破嗓子</span>喊了！<br>
+        手机微信一键把通知推到黑板大屏
+      </p>
+    </div>
+
+    <!-- 底部信任标签 -->
+    <div class="bottom-badge">
+      <span class="dot"></span>
+      希沃 / 鸿合 / 触控一体机通用 · 零成本即用
+    </div>
+  </div>
+
+  <div class="tip-bar">
+    💡 提示：按系统截图快捷键（如 Win + Shift + S 或微信截图），框选中间卡片即可保存为超清无瑕大字报封面！
+  </div>
+
+</body>
+</html>

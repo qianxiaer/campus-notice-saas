@@ -1,0 +1,60 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: campus-notice-server
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://43.180.203.248:13306/askzhao?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: askzhao
+    password: N5xmRfmP6fDDfZ6K
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      idle-timeout: 300000
+      pool-name: CampusHikariCP
+      max-lifetime: 1800000
+      connection-timeout: 30000
+  data:
+    redis:
+      host: ${REDIS_HOST:43.180.203.248}
+      port: ${REDIS_PORT:26739}
+      password: ${REDIS_PASSWORD:DJ7TcdjcFmKTzwE5}
+      database: 0
+      timeout: 3000ms
+  rabbitmq:
+    host: ${RABBITMQ_HOST:43.180.203.248}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USERNAME:teacher}
+    password: ${RABBITMQ_PASSWORD:p@ssw0rd}
+    virtual-host: ${RABBITMQ_VHOST:/school}
+    listener:
+      simple:
+        acknowledge-mode: auto
+        concurrency: 2
+        max-concurrency: 5
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+
+# 校园通知配置
+campus:
+  mq:
+    # 是否启用 RabbitMQ 分布式消息总线 (false: 本地内存模式, true: RabbitMQ 模式)
+    enabled: ${CAMPUS_MQ_ENABLED:true}
+  security:
+    # 敏感词匹配策略: true-阻断投送, false-脱敏替换
+    block-on-sensitive: true
+  notice:
+    # 默认弹窗持续秒数
+    default-duration-sec: 15
+    # 配对码有效时间(分钟)
+    pair-code-expire-minutes: 10
